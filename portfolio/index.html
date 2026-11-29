@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cheng Wai Chun（鄭偉俊）</title>
+    <meta name="description" content="Personal site of Cheng Wai Chun (KK), a software developer based in Hong Kong.">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#141413">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <input class="lang-state" type="radio" name="lang" id="lang-en" checked>
+    <input class="lang-state" type="radio" name="lang" id="lang-zh">
+    <script>
+      try {
+        if (localStorage.getItem("kk-lang") === "zh") {
+          document.getElementById("lang-zh").checked = true;
+          document.documentElement.lang = "zh-HK";
+        }
+      } catch (e) {}
+    </script>
+
+    <a class="skip en" href="#content">Skip to content</a>
+    <a class="skip zh" href="#content">跳至內容</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="#content">KK</a>
+      <nav class="site-nav" aria-label="On this page">
+        <a href="#about"><span class="en">About</span><span class="zh">關於</span></a>
+        <a href="#work"><span class="en">Work</span><span class="zh">工作</span></a>
+        <a href="#projects"><span class="en">Projects</span><span class="zh">項目</span></a>
+        <a href="#skills"><span class="en">Skills</span><span class="zh">技術</span></a>
+        <a href="#ai"><span class="en">AI</span><span class="zh">人工智能</span></a>
+        <a href="#education"><span class="en">Education</span><span class="zh">學歷</span></a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <label for="lang-en">English</label>
+        <label for="lang-zh">繁體</label>
+      </div>
+    </header>
+
+    <main id="content">
+      <header class="intro">
+        <h1>
+          <span class="en display-latin">Cheng <span class="name-break">Wai Chun</span></span>
+          <span class="zh display-han">鄭偉俊</span>
+        </h1>
+        <p class="alias">
+          <span class="en display-han">鄭偉俊</span>
+          <span class="zh display-latin">Cheng Wai Chun</span>
+          <span class="alias-kk">KK</span>
+        </p>
+        <p class="place">
+          <span class="en">Hong Kong</span>
+          <span class="zh">香港</span>
+        </p>
+        <p class="lede">
+          <span class="en">He prefers work he can stand behind. He would rather say a little less than dress it up, and the analysis stays with the delivery.</span>
+          <span class="zh">他寧可做自己站得住的工作。他寧願少說一句，也不把事情講得比實際好看。分析會做到交付。</span>
+        </p>
+      </header>
+
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">
+          <span class="en">About</span>
+          <span class="zh">關於</span>
+        </h2>
+        <p class="prose">
+          <span class="en">He has more than seven years in software development, mainly at software houses serving enterprise clients. The work has covered server setup, database design, development, deployment, and CI/CD.</span>
+          <span class="zh">他做軟件開發超過七年，主要在軟件公司，服務企業客戶。工作涵蓋伺服器設置、資料庫設計、開發、部署，以及 CI/CD。</span>
+        </p>
+        <dl class="points">
+          <div>
+            <dt><span class="en">Honest</span><span class="zh">直白</span></dt>
+            <dd>
+              <span class="en">He dislikes exaggerating. To him, pretending is a kind of lying.</span>
+              <span class="zh">他不喜歡誇大。對他來說，假裝就是說謊。</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="en">Standards</span><span class="zh">標準</span></dt>
+            <dd>
+              <span class="en">His standards are high. He does not treat them as a performance.</span>
+              <span class="zh">標準放得高，但不是拿來表演。</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="en">Values</span><span class="zh">在意</span></dt>
+            <dd>
+              <span class="en">He wants the work to mean something, rather than going through the motions.</span>
+              <span class="zh">他在意工作有沒有意義，而不是只求做完。</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="en">Approach</span><span class="zh">做法</span></dt>
+            <dd>
+              <span class="en">Analysis and delivery are one job: requirements, API specifications, ERDs and sequence diagrams, then UAT, go-live, and the client’s problems.</span>
+              <span class="zh">分析與交付是同一件事：需求、API 規格、ERD 與序列圖，然後是用戶驗收測試、上線，以及客戶的問題。</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="en">People</span><span class="zh">合作</span></dt>
+            <dd>
+              <span class="en">He has led one or two junior developers, through task breakdown, estimation, and code review. He has worked with overseas and mainland colleagues.</span>
+              <span class="zh">他帶領過一至兩位初級開發人員，範圍是拆解任務、估算和程式碼覆核。他與海外及內地的同事合作過。</span>
+            </dd>
+          </div>
+          <div>
+            <dt><span class="en">Languages</span><span class="zh">語言</span></dt>
+            <dd>
+              <span class="en">Cantonese, Mandarin, and English. His written Chinese is proficient.</span>
+              <span class="zh">粵語、普通話、英語。中文寫作熟練。</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="work" aria-labelledby="work-heading">
+        <h2 id="work-heading">
+          <span class="en">Work</span>
+          <span class="zh">工作</span>
+        </h2>
+        <ol class="entries">
+          <li>
+            <h3>
+              <span class="en">Freelance Programmer</span>
+              <span class="zh">自由程式員</span>
+            </h3>
+            <p class="meta">
+              <span class="en">Self-employed · Mar 2026–Present</span>
+              <span class="zh">自僱 · 2026年3月至今</span>
+            </p>
+            <p>
+              <span class="en">Client work includes Keysoc. This is not a full-time Keysoc role. The work is n8n workflows: scheduled synchronisation, cross-system data mapping, and notifications.</span>
+              <span class="zh">客戶工作包括 Keysoc，這不是 Keysoc 的全職。工作是 n8n 流程：排程同步、跨系統資料對應，以及通知。</span>
+            </p>
+          </li>
+          <li>
+            <h3>
+              <span class="en">Senior Backend Developer</span>
+              <span class="zh">高級後端開發人員</span>
+            </h3>
+            <p class="meta">
+              <span class="en">Keysoc Limited · full-time · Jan 2020–Aug 2023</span>
+              <span class="zh">Keysoc Limited · 全職 · 2020年1月至2023年8月</span>
+            </p>
+            <p>
+              <span class="en">About nine web and mobile projects, using Ruby on Rails, MySQL, and AWS. On selected projects he led the backend and guided one or two developers through task breakdown, estimation, and code review. He turned requirements into API specifications, ERDs, and sequence diagrams, and worked with project managers, product owners, and outsourced teams through UAT and go-live.</span>
+              <span class="zh">約九個網站及流動應用項目，使用 Ruby on Rails、MySQL 及 AWS。在部分項目他帶領後端，並指導一至兩位開發人員做任務拆解、估算和程式碼覆核。他把需求寫成 API 規格、ERD 及序列圖，並與專案經理、產品負責人和外判團隊合作，直到用戶驗收測試及上線。</span>
+            </p>
+          </li>
+          <li>
+            <h3>
+              <span class="en">Application Developer (Backend)</span>
+              <span class="zh">應用程式開發人員（後端）</span>
+            </h3>
+            <p class="meta">
+              <span class="en">Legato Technologies Limited · Nov 2017–Nov 2019</span>
+              <span class="zh">Legato Technologies Limited · 2017年11月至2019年11月</span>
+            </p>
+          </li>
+          <li>
+            <h3>
+              <span class="en">Programmer</span>
+              <span class="zh">程式員</span>
+            </h3>
+            <p class="meta">
+              <span class="en">Continuous Technologies International Limited · Oct 2016–Oct 2017</span>
+              <span class="zh">Continuous Technologies International Limited · 2016年10月至2017年10月</span>
+            </p>
+          </li>
+        </ol>
+        <p class="prose follow">
+          <span class="en">The earlier roles at Legato and Continuous covered PHP/Laravel and C#/SQL Server systems, AWS-hosted applications, and the full software development lifecycle.</span>
+          <span class="zh">在 Legato 與 Continuous 較早的工作，涵蓋 PHP/Laravel 及 C#/SQL Server 系統、部署於 AWS 的應用程式，以及完整的軟件開發周期。</span>
+        </p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">
+          <span class="en">Projects</span>
+          <span class="zh">項目</span>
+        </h2>
+        <p class="era">
+          <span class="en">Keysoc Limited · client project, freelance · Mar 2026–Present</span>
+          <span class="zh">Keysoc Limited · 客戶項目，自由工作 · 2026年3月至今</span>
+        </p>
+        <ol class="entries projects">
+          <li>
+            <h3>HL N8N</h3>
+            <p class="meta">
+              <span class="en">Keysoc · Mar 2026–Present</span>
+              <span class="zh">Keysoc · 2026年3月至今</span>
+            </p>
+            <p>
+              <span class="en">Low-code n8n workflow automation for a Keysoc client project.</span>
+              <span class="zh">為 Keysoc 客戶項目而做的低程式碼 n8n 流程自動化。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Revamped existing workflows and built features for scheduled-job synchronisation, data mapping, and notifications.</span>
+                <span class="zh">重整現有流程，並為排程工作的同步、資料對應及通知加入功能。</span>
+              </li>
+              <li>
+                <span class="en">Collected requirements through Keysoc; estimated, tested, and fixed issues, working with mainland colleagues.</span>
+                <span class="zh">經 Keysoc 收集需求；估算、測試及修正問題，並與內地同事合作。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: n8n (low-code), JavaScript, PostgreSQL, Docker Compose, JiHu GitLab</span>
+              <span class="zh">技術：n8n（低程式碼）、JavaScript、PostgreSQL、Docker Compose、極狐 GitLab</span>
+            </p>
+          </li>
+        </ol>
+
+        <p class="era">
+          <span class="en">Keysoc Limited · full-time · Jan 2020–Aug 2023</span>
+          <span class="zh">Keysoc Limited · 全職 · 2020年1月至2023年8月</span>
+        </p>
+        <ol class="entries projects">
+          <li>
+            <h3>Shopping+</h3>
+            <p class="meta">
+              <span class="en">Swire Properties · 2020–2023</span>
+              <span class="zh">太古地產 · 2020–2023</span>
+            </p>
+            <p>
+              <span class="en">eCommerce platform for purchases, order tracking, and redemption.</span>
+              <span class="zh">電子商貿平台，用於購物、訂單追蹤及兌換。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Led backend development; designed schemas and APIs; wrote API documentation, ERDs, sequence diagrams, and flowcharts.</span>
+                <span class="zh">帶領後端開發；設計資料庫結構及 API；撰寫 API 文件、ERD、序列圖及流程圖。</span>
+              </li>
+              <li>
+                <span class="en">Integrated Adyen payment, Queue-it, SmarTone SMS, and email; investigated production incidents and performance issues.</span>
+                <span class="zh">整合 Adyen 付款、Queue-it、SmarTone 短訊及電郵；調查生產環境事故及效能問題。</span>
+              </li>
+              <li>
+                <span class="en">Ran JMeter tests at about 800–1,000 concurrent users; resolved N+1 bottlenecks with Redis caching and indexing.</span>
+                <span class="zh">以 JMeter 測試約 800–1,000 名同時在線用戶；以 Redis 快取及索引處理 N+1 瓶頸。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, Redis, Sidekiq, AWS, JMeter</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、Redis、Sidekiq、AWS、JMeter</span>
+            </p>
+          </li>
+          <li>
+            <h3>Tenant App System</h3>
+            <p class="meta">
+              <span class="en">Swire Properties · 2021–2023</span>
+              <span class="zh">太古地產 · 2021–2023</span>
+            </p>
+            <p>
+              <span class="en">Tenant platform for scanning Shopping+ eCoupons and operating a redemption dashboard.</span>
+              <span class="zh">租戶平台，用以掃描 Shopping+ 電子優惠券，以及操作兌換儀表板。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Developed APIs for coupon scanning and redemption dashboards; designed schemas and estimated the APIs required.</span>
+                <span class="zh">開發優惠券掃描及兌換儀表板的 API；設計資料庫結構，並估算所需 API。</span>
+              </li>
+              <li>
+                <span class="en">Supported UAT, defect investigation, and enhancements; worked with front-end teammates.</span>
+                <span class="zh">支援用戶驗收測試、缺陷調查及功能改進；與前端同事合作。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, Redis, AWS</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、Redis、AWS</span>
+            </p>
+          </li>
+          <li>
+            <h3>Centralized CMS</h3>
+            <p class="meta">
+              <span class="en">K11 · 2020–2023</span>
+              <span class="zh">K11 · 2020–2023</span>
+            </p>
+            <p>
+              <span class="en">Centralized CMS for K11 applications, including APIs, scheduled jobs, and third-party integrations.</span>
+              <span class="zh">K11 應用程式的集中式內容管理系統，包括 API、排程工作及第三方整合。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Maintained the CMS and APIs, and implemented cron jobs for new features.</span>
+                <span class="zh">維護內容管理系統及 API，並為新功能實作 cron 工作。</span>
+              </li>
+              <li>
+                <span class="en">Supported integration across K11 systems. The CMS work included jQuery and HTML5.</span>
+                <span class="zh">支援 K11 各系統之間的整合。內容管理系統的工作包括 jQuery 及 HTML5。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, jQuery, HTML5</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、jQuery、HTML5</span>
+            </p>
+          </li>
+          <li>
+            <h3>eShop Content Management System</h3>
+            <p class="meta">
+              <span class="en">K11 · 2022</span>
+              <span class="zh">K11 · 2022</span>
+            </p>
+            <p>
+              <span class="en">eShop CMS for the K11 applications.</span>
+              <span class="zh">K11 應用程式的電子商店內容管理系統。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Developed APIs, features, and updates, and supported integration with the K11 applications.</span>
+                <span class="zh">開發 API、功能及更新，並支援與 K11 應用程式的整合。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, jQuery, HTML5</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、jQuery、HTML5</span>
+            </p>
+          </li>
+          <li>
+            <h3>Electricity Saving System</h3>
+            <p class="meta">
+              <span class="en">NWD · 2022–2023</span>
+              <span class="zh">NWD · 2022–2023</span>
+            </p>
+            <p>
+              <span class="en">Platform for users to earn K Dollar through electricity-saving activities.</span>
+              <span class="zh">讓用戶透過節電活動賺取 K Dollar 的平台。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Designed and implemented database schemas; identified and estimated the APIs required.</span>
+                <span class="zh">設計並實作資料庫結構；識別及估算所需 API。</span>
+              </li>
+              <li>
+                <span class="en">Worked with outsourced front-end developers; supported development, testing, and UAT defect resolution.</span>
+                <span class="zh">與外判前端開發人員合作；支援開發、測試，以及用戶驗收測試的缺陷處理。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, Redis, Sidekiq, AWS (incl. SNS/SES)</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、Redis、Sidekiq、AWS（包括 SNS/SES）</span>
+            </p>
+          </li>
+          <li>
+            <h3>Notification Server</h3>
+            <p class="meta">
+              <span class="en">NWD · 2022–2023</span>
+              <span class="zh">NWD · 2022–2023</span>
+            </p>
+            <p>
+              <span class="en">Notification microservice integrated with K11.</span>
+              <span class="zh">與 K11 整合的通知微服務。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Contributed to a system that receives SQS messages and sends structured push notifications.</span>
+                <span class="zh">參與一個接收 SQS 訊息並發送結構化推送通知的系統。</span>
+              </li>
+              <li>
+                <span class="en">Implemented database storage of SQS messages.</span>
+                <span class="zh">實作將 SQS 訊息存入資料庫。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: Ruby on Rails, MySQL, AWS SQS</span>
+              <span class="zh">技術：Ruby on Rails、MySQL、AWS SQS</span>
+            </p>
+          </li>
+        </ol>
+
+        <p class="era">
+          <span class="en">Legato Technologies Limited · Nov 2017–Nov 2019</span>
+          <span class="zh">Legato Technologies Limited · 2017年11月至2019年11月</span>
+        </p>
+        <ol class="entries projects">
+          <li>
+            <h3>Content Management System</h3>
+            <p class="meta">
+              <span class="en">ELCHK · 2018–2019</span>
+              <span class="zh">ELCHK · 2018–2019</span>
+            </p>
+            <p>
+              <span class="en">CMS for elderly users’ personal information, appointments, and exercise logs, via iPad and mobile apps.</span>
+              <span class="zh">供長者經 iPad 及流動應用程式管理個人資料、預約及運動紀錄的內容管理系統。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Designed schemas, ERDs, and flowcharts.</span>
+                <span class="zh">設計資料庫結構、ERD 及流程圖。</span>
+              </li>
+              <li>
+                <span class="en">Developed and maintained the CMS and its APIs.</span>
+                <span class="zh">開發及維護內容管理系統及其 API。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: PHP, Laravel, MySQL, AWS (EC2, RDS)</span>
+              <span class="zh">技術：PHP、Laravel、MySQL、AWS（EC2、RDS）</span>
+            </p>
+          </li>
+          <li>
+            <h3>Magazine Management System</h3>
+            <p class="meta">
+              <span class="en">SCMag · 2017–2018</span>
+              <span class="zh">SCMag · 2017–2018</span>
+            </p>
+            <p>
+              <span class="en">Application for magazine viewing and subscriptions.</span>
+              <span class="zh">供閱讀雜誌及訂閱的應用程式。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Developed magazine viewing, subscription, and messaging functions.</span>
+                <span class="zh">開發雜誌閱讀、訂閱及訊息功能。</span>
+              </li>
+              <li>
+                <span class="en">Focused on coupon and magazine-redemption features.</span>
+                <span class="zh">著重優惠券及雜誌兌換功能。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: PHP, CodeIgniter, MySQL</span>
+              <span class="zh">技術：PHP、CodeIgniter、MySQL</span>
+            </p>
+          </li>
+          <li>
+            <h3>Restaurant CMS</h3>
+            <p class="meta">
+              <span class="en">M1 Group · 2017–2019</span>
+              <span class="zh">M1 Group · 2017–2019</span>
+            </p>
+            <p>
+              <span class="en">CMS integrated with POS functions for restaurant management.</span>
+              <span class="zh">與 POS 功能整合、用於餐廳管理的內容管理系統。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Developed shop-management and member-management functions.</span>
+                <span class="zh">開發店舖管理及會員管理功能。</span>
+              </li>
+              <li>
+                <span class="en">Integrated the CMS with the POS system.</span>
+                <span class="zh">將內容管理系統與 POS 系統整合。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: PHP, CodeIgniter, MySQL</span>
+              <span class="zh">技術：PHP、CodeIgniter、MySQL</span>
+            </p>
+          </li>
+          <li>
+            <h3>Restaurant CMS</h3>
+            <p class="meta">
+              <span class="en">Outback · 2017–2019</span>
+              <span class="zh">Outback · 2017–2019</span>
+            </p>
+            <p>
+              <span class="en">Restaurant website and CMS.</span>
+              <span class="zh">餐廳網站及內容管理系統。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Updated existing features.</span>
+                <span class="zh">更新現有功能。</span>
+              </li>
+              <li>
+                <span class="en">Developed membership management, news, menu, and company pages.</span>
+                <span class="zh">開發會員管理、消息、餐牌及公司頁面。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: PHP, CodeIgniter, MySQL</span>
+              <span class="zh">技術：PHP、CodeIgniter、MySQL</span>
+            </p>
+          </li>
+          <li>
+            <h3>Website</h3>
+            <p class="meta">
+              <span class="en">Learning Time · 2017–2019</span>
+              <span class="zh">Learning Time · 2017–2019</span>
+            </p>
+            <p>
+              <span class="en">Promotional website for baby kits and programmes.</span>
+              <span class="zh">嬰兒套裝及課程的推廣網站。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Front-end development of the home, how-it-works, feature, contact, and about-us pages.</span>
+                <span class="zh">負責首頁、運作方式、功能介紹、聯絡及關於我們等頁面的前端開發。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: JavaScript, HTML, CSS, Bootstrap</span>
+              <span class="zh">技術：JavaScript、HTML、CSS、Bootstrap</span>
+            </p>
+          </li>
+        </ol>
+
+        <p class="era">
+          <span class="en">Continuous Technologies International Limited · Oct 2016–Oct 2017</span>
+          <span class="zh">Continuous Technologies International Limited · 2016年10月至2017年10月</span>
+        </p>
+        <ol class="entries projects">
+          <li>
+            <h3>CRMEasy</h3>
+            <p class="meta">
+              <span class="en">2016–2017 · Clients: Open University of Hong Kong, UA Finance, PrimeCredit, HKJC</span>
+              <span class="zh">2016–2017 · 客戶：香港公開大學、UA Finance、PrimeCredit、HKJC</span>
+            </p>
+            <p>
+              <span class="en">Call-centre application for recording and viewing client information during calls.</span>
+              <span class="zh">電話中心應用程式，於通話期間記錄及查閱客戶資料。</span>
+            </p>
+            <ul>
+              <li>
+                <span class="en">Maintained and improved the CRM; installed application software and resolved environment issues.</span>
+                <span class="zh">維護及改進客戶關係管理系統；安裝應用程式軟件，並處理環境問題。</span>
+              </li>
+              <li>
+                <span class="en">Performed testing and supported customer needs and feedback.</span>
+                <span class="zh">進行測試，並支援客戶需要及意見。</span>
+              </li>
+            </ul>
+            <p class="tech">
+              <span class="en">Tech: C#, WinForms, SQL Server, Crystal Reports, SVN</span>
+              <span class="zh">技術：C#、WinForms、SQL Server、Crystal Reports、SVN</span>
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">
+          <span class="en">Skills</span>
+          <span class="zh">技術</span>
+        </h2>
+        <div class="skill-block">
+          <h3>
+            <span class="en">Primary</span>
+            <span class="zh">主要</span>
+          </h3>
+          <ul class="stack">
+            <li>Ruby on Rails</li>
+            <li>PHP / Laravel</li>
+            <li>JavaScript / TypeScript (Node.js)</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>
+            <span class="en">Data</span>
+            <span class="zh">資料</span>
+          </h3>
+          <p>
+            <span class="en">MySQL. He can also work with MariaDB, and he has worked with SQL Server and PostgreSQL.</span>
+            <span class="zh">MySQL。他亦可以處理 MariaDB，並曾使用 SQL Server 及 PostgreSQL。</span>
+          </p>
+        </div>
+        <div class="skill-block">
+          <h3>
+            <span class="en">Familiar</span>
+            <span class="zh">熟悉</span>
+          </h3>
+          <p>
+            <span class="en">Java and Spring Boot are familiar to him. They are not his primary stack.</span>
+            <span class="zh">Java 與 Spring Boot 他熟悉，但不是他的主要技術。</span>
+          </p>
+          <p>
+            <span class="en">React: familiar, no production experience.</span>
+            <span class="zh">React：熟悉，沒有生產環境經驗。</span>
+          </p>
+        </div>
+        <div class="skill-block">
+          <h3>
+            <span class="en">Also used</span>
+            <span class="zh">亦曾使用</span>
+          </h3>
+          <ul class="stack">
+            <li>AWS</li>
+            <li>Docker</li>
+            <li>RESTful APIs</li>
+            <li>n8n</li>
+            <li>GitHub Actions</li>
+            <li>OpenCode</li>
+            <li>DeepSeek</li>
+            <li>JMeter</li>
+            <li>Redis</li>
+            <li>Adyen</li>
+            <li>SMS</li>
+          </ul>
+          <p>
+            <span class="en">He has worked on N+1 queries and with Redis. AWS work has included incident handling. Integrations have included Adyen and SMS.</span>
+            <span class="zh">他處理過 N+1 查詢，也用過 Redis。AWS 的工作包括事故處理。整合包括 Adyen 與 SMS。</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="ai" aria-labelledby="ai-heading">
+        <h2 id="ai-heading">
+          <span class="en">AI-assisted engineering</span>
+          <span class="zh">人工智能輔助開發</span>
+        </h2>
+        <ol class="entries">
+          <li>
+            <p>
+              <span class="en">Java wallet work, with unit tests run in GitHub Actions.</span>
+              <span class="zh">Java 錢包相關工作，並以 GitHub Actions 執行單元測試。</span>
+            </p>
+          </li>
+          <li>
+            <p>
+              <span class="en">OpenCode with DeepSeek, used to analyse code, locate errors, and understand architecture. Credentials stay out of the AI context.</span>
+              <span class="zh">以 OpenCode 配合 DeepSeek 分析程式碼、找出錯誤、理解架構。憑證不會放進人工智能的上下文。</span>
+            </p>
+          </li>
+          <li>
+            <p>
+              <span class="en">Process flows and Grok Bot, used in day-to-day development.</span>
+              <span class="zh">以流程及 Grok Bot 處理日常開發。</span>
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">
+          <span class="en">Education</span>
+          <span class="zh">學歷</span>
+        </h2>
+        <ol class="entries">
+          <li>
+            <h3>
+              <span class="en">Bachelor of Computing (Internet Technology) with honours</span>
+              <span class="zh">電腦學榮譽學士（互聯網技術）</span>
+            </h3>
+            <p class="meta">
+              <span class="en">The Open University of Hong Kong, now Hong Kong Metropolitan University · 2013–2016</span>
+              <span class="zh">香港公開大學（現為香港都會大學）· 2013–2016</span>
+            </p>
+          </li>
+          <li>
+            <h3>
+              <span class="en">Higher Diploma in Network and Mobile Computing</span>
+              <span class="zh">網絡及流動運算高級文憑</span>
+            </h3>
+            <p class="meta">
+              <span class="en">IVE (Sha Tin) · 2010–2013</span>
+              <span class="zh">香港專業教育學院（沙田）· 2010–2013</span>
+            </p>
+          </li>
+          <li>
+            <h3>
+              <span class="en">Foundation Diploma (Computing Stream)</span>
+              <span class="zh">基礎文憑（電腦學範疇）</span>
+            </h3>
+            <p class="meta">
+              <span class="en">IVE (Sha Tin) · 2009–2010</span>
+              <span class="zh">香港專業教育學院（沙田）· 2009–2010</span>
+            </p>
+          </li>
+          <li>
+            <h3>CISE (CISP)</h3>
+            <p class="meta">
+              <span class="en">CISE examination under CISP, passed</span>
+              <span class="zh">CISP 下的 CISE 考試，已通過</span>
+            </p>
+          </li>
+        </ol>
+        <p class="era">
+          <span class="en">Certificates</span>
+          <span class="zh">證書</span>
+        </p>
+        <ul class="entries certs">
+          <li>
+            <p>
+              <span class="en">Google AI Professional Certificate; Google AI Essentials Certificate — Coursera (2026)</span>
+              <span class="zh">Google AI Professional Certificate；Google AI Essentials Certificate — Coursera（2026）</span>
+            </p>
+          </li>
+          <li>
+            <p>
+              <span class="en">CCNA Exploration (Network Fundamentals; Routing Protocols and Concepts; LAN Switching and Wireless; Accessing the WAN) — Cisco Networking Academy (2011–2012)</span>
+              <span class="zh">CCNA Exploration（網絡基礎；路由協定與概念；區域網絡交換及無線；接達廣域網絡）— Cisco Networking Academy（2011–2012）</span>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="also" aria-labelledby="also-heading">
+        <h2 id="also-heading">
+          <span class="en">Also</span>
+          <span class="zh">其他</span>
+        </h2>
+        <p class="prose">
+          <span class="en">Part-time, he does reader-facing computer support in public libraries. That is with Adecco Personnel Limited from June 2026, previously Manpower Services (Hong Kong) Limited from March to May 2026, and earlier Global Technology Integrator Limited (GTI) from 2014 to 2016. It is support for readers, and it shows patience and plain explanation.</span>
+          <span class="zh">他兼職在公共圖書館做面向讀者的電腦支援。2026年6月起於 Adecco Personnel Limited，此前 2026年3月至5月於 Manpower Services (Hong Kong) Limited，更早 2014至2016年於 Global Technology Integrator Limited（GTI）。對象是讀者，看得出耐心，也要把事情說得明白。</span>
+        </p>
+        <p class="prose follow">
+          <span class="en">He is registered as a health worker (保健員) with the Hong Kong Social Welfare Department, under the Residential Care Homes (Elderly Persons) Regulation.</span>
+          <span class="zh">他已向香港社會福利署註冊為保健員，依據《安老院規例》。</span>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        <span class="en">Cheng Wai Chun</span>
+        <span class="zh">鄭偉俊</span>
+      </p>
+    </footer>
+
+    <script src="js/lang.js"></script>
+  </body>
+</html>
